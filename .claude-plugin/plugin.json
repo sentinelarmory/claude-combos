@@ -1,0 +1,8 @@
+{
+  "name": "combos",
+  "version": "0.1.0",
+  "description": "Sentinel AI Systems presents Combos for Claude Code CLI: a model-routing menu with agents, a Fable toggle, tokens saved and plan limits with a run-out forecast",
+  "author": { "name": "Sentinel AI Systems" },
+  "license": "UNLICENSED",
+  "types": "./types/index.d.ts"
+}

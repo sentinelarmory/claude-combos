@@ -1,0 +1,13 @@
+{
+  "name": "sentinelarmory-combos",
+  "owner": {
+    "name": "Sentinel AI Systems"
+  },
+  "plugins": [
+    {
+      "name": "combos",
+      "source": "./"
+    }
+  ],
+  "description": "Combos for Claude Code CLI: model-routing menu"
+}
